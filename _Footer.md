@@ -1,2 +1,1 @@
-Developed by TinyPlay Games.
-Provided under MIT License.
+2023 (C) Developed by TinyPlay Games. Provided under MIT License.
