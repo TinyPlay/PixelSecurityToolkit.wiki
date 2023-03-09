@@ -38,21 +38,21 @@ The current version of PixelSecurity Toolkit contains modules:
 
 ## Object Serializers
 The current version of PixelSecurity Toolkit contains different object serializers for your games:
-* [JSON Object Serializer]();
-* [XML Object Serializer]();
-* [Binary Object Serializer]();
-* [PlayerPrefs Object Serializer]();
+* [JSON Object Serializer](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Object-Serializers#json-object-serializer);
+* [XML Object Serializer](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Object-Serializers#xml-object-serializer);
+* [Binary Object Serializer](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Object-Serializers#binary-object-serializer);
+* [PlayerPrefs Object Serializer](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Object-Serializers#playerprefs-object-serializer);
 
 ## Encryption Classes
 The current version of PixelSecurity Toolkit contains a lot of Encryption classes for your games:
-* [AES Encryption]();
-* [DES Encryption]();
-* [XOR Encryption]();
-* [Base64 Converter]();
-* [MD5 Hash Module]();
-* [SHA1/SHA256/SHA512 Hash Modules]();
-* [RSA Encryption]();
-* [xxHash Module]();
+* [AES Encryption](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#aes-encryption);
+* [DES Encryption](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#des-encryption);
+* [XOR Encryption](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#xor-encryption);
+* [Base64 Converter](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#base64-converter);
+* [MD5 Hash Module](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#md5-hashing);
+* [SHA1/SHA256/SHA512 Hash Modules](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#sha-hash-modules);
+* [RSA Encryption](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#rsa-encryption);
+* [xxHash Module](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#xxhash-module);
 
 ## About Us
 Pixel Security Toolkit developed by TinyPlay Games.<br/>
