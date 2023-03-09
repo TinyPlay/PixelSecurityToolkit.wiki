@@ -26,7 +26,33 @@ memoryProtector.DOSOMESTAFF();
 **All done! You can use your PixelSecurity Toolkit!**
 
 ## Modules
-Coming Soon
+The current version of PixelSecurity Toolkit contains modules:
+* [Secured Memory Module](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Modules#secured-memory);
+* [Injection Protector](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Modules#secured-memory);
+* [Speedhack Protector](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Modules#secured-memory);
+* [Teleport Protector](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Modules#secured-memory);
+* [Wallhack Protector](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Modules#secured-memory);
+* [Secured Time](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Modules#secured-memory);
+* [Privacy Module](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Modules#secured-memory);
+* [Terms of Service Module](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Modules#secured-memory);
+
+## Object Serializers
+The current version of PixelSecurity Toolkit contains different object serializers for your games:
+* [JSON Object Serializer]();
+* [XML Object Serializer]();
+* [Binary Object Serializer]();
+* [PlayerPrefs Object Serializer]();
+
+## Encryption Classes
+The current version of PixelSecurity Toolkit contains a lot of Encryption classes for your games:
+* [AES Encryption]();
+* [DES Encryption]();
+* [XOR Encryption]();
+* [Base64 Converter]();
+* [MD5 Hash Module]();
+* [SHA1/SHA256/SHA512 Hash Modules]();
+* [RSA Encryption]();
+* [xxHash Module]();
 
 ## About Us
 Pixel Security Toolkit developed by TinyPlay Games.<br/>
