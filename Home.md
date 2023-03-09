@@ -7,7 +7,23 @@ This is the simple and complex security toolkit for your game with different mod
 Download and Import latest package from [Releases Page](https://github.com/TinyPlay/PixelSecurityToolkit/releases)
 
 ## Get Started
-Coming Soon
+After installing the Security Toolkit, you need to take simple steps to integrate and configure it.
+
+First of all, open the settings window by selecting **"Pixel Security => Settings"** in the top menu of Unity, make the necessary settings and click "Save Settings", or simply close the window.
+
+**Next, use the code to initialize and use any of the modules:**
+```csharp
+SecuredMemory memoryProtector = new SecuredMemory();
+PixelGuard.Instance.SetupModule<SecuredMemory>(memoryProtector);
+```
+
+**To get a module already initialized, you can use the construct:**
+```csharp
+SecuredMemory memoryProtector = (SecuredMemory)PixelGuard.Instance.GetModule<SecuredMemory>();
+memoryProtector.DOSOMESTAFF();
+```
+
+**All done! You can use your PixelSecurity Toolkit!**
 
 ## Modules
 Coming Soon
