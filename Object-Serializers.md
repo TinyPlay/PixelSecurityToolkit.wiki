@@ -2,10 +2,10 @@
 The PixelSecurity Toolkit provides a wide range of classes for serializing and deserializing your objects. You might need this to save your classes to a file or other sources, and then retrieve it and convert it back to an object.
 
 **Available Object Serializers:**
-* [JSON File Serializer with Encryption Providers Support]();
-* [XML File Serializer]();
-* [Binary File Serializer]();
-* [Player Prefs Serializer with Encryption Providers Support]();
+* [JSON File Serializer with Encryption Providers Support](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Object-Serializers#json-object-serializer);
+* [XML File Serializer](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Object-Serializers#xml-object-serializer);
+* [Binary File Serializer](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Object-Serializers#binary-object-serializer);
+* [Player Prefs Serializer with Encryption Providers Support](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Object-Serializers#playerprefs-object-serializer);
 
 **For Example we have an object based on class:**
 ```csharp
@@ -35,12 +35,50 @@ serializer.SaveObject(myObj); // Save myObj object to JSON file
 ```
 
 ## JSON Object Serializer
+This modules provide JSON Object Serialization/Deserialization methods with [Encryption Providers support](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers).
+
+**Available Options in Constructor:**
+* **Path(string)** - Path for save/load object from file;
+* **Encoding(Encoding)** - File Encoding for serialization. By default UTF8;
+* **Encryptor(IDataEncryption)** - [Encryption Providers](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers);
+
+**Available Methods:**
+* **SaveObject(dataToSave)** - Serialize and Save object to file;
+* **LoadObject(inputObject)** - Deserialize object from file to inputObject instance;
 
 ## Binary Object Serializer
+This modules provide Binary Object Serialization/Deserialization methods.
+
+**Available Options in Constructor:**
+* **Path(string)** - Path for save/load object from file;
+
+**Available Methods:**
+* **SaveObject(dataToSave)** - Serialize and Save object to file;
+* **LoadObject(inputObject)** - Deserialize object from file to inputObject instance;
 
 ## XML Object Serializer
+This modules provide XML Object Serialization/Deserialization methods.
+
+**Available Options in Constructor:**
+* **Path(string)** - Path for save/load object from file;
+* **Encoding(Encoding)** - File Encoding for serialization. By default UTF8;
+
+**Available Methods:**
+* **SaveObject(dataToSave)** - Serialize and Save object to file;
+* **LoadObject(inputObject)** - Deserialize object from file to inputObject instance;
 
 ## PlayerPrefs Object Serializer
+This modules provide JSON Object Serialization/Deserialization to PlayerPrefs methods with [Encryption Providers support](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers).
+
+**Note! PlayerPrefs has limitation for size of the value. Please, read Unity documentation to read more**
+
+**Available Options in Constructor:**
+* **PlayerPrefsKey(string)** - PlayerPrefs Key Name;
+* **Encryptor(IDataEncryption)** - [Encryption Providers](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers);
+
+**Available Methods:**
+* **SaveObject(dataToSave)** - Serialize and Save object to PlayerPrefs;
+* **LoadObject(inputObject)** - Deserialize object from PlayerPrefs to inputObject instance;
 
 ## Write your own Object Serialzier
 You also can create your own object serializer. Just create new class in "Assets/PixelSecurity/Core/Serializer/" based on ISerializer interface:
