@@ -132,8 +132,8 @@ This module provide [xxHash algorythm](https://github.com/Cyan4973/xxHash) reali
 * **DecodeString(string)** - Not allowed for Hashes;
 * **DecodeBinary(byte[])** - Not allowed for Hashes;
 
-## Writing your own module
-To produce your own module you can create a new provider class in "Assets/PixelSecurity/Core/Encryption" folder based on *IDataEncryption* interface:
+## Writing your own provider
+To produce your own provider you can create a new provider class in "Assets/PixelSecurity/Core/Encryption" folder based on *IDataEncryption* interface:
 ```csharp
 namespace PixelSecurity.Core.Encryption
 {
