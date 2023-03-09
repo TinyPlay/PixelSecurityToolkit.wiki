@@ -2,14 +2,14 @@
 The Pixel Security Toolkit includes a number of providers to provide encryption and hashing in your games. You can use them without connecting any Toolkit modules.
 
 **Current Providers List:**
-* [AES Encryption]();
-* [DES Encryption]();
-* [XOR Encryption]();
-* [Base64 Converter]();
-* [MD5 Hash Module]();
-* [SHA1/SHA256/SHA512 Hash Modules]();
-* [RSA Encryption]();
-* [xxHash Module]();
+* [AES Encryption](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#aes-encryption);
+* [DES Encryption](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#des-encryption);
+* [XOR Encryption](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#xor-encryption);
+* [Base64 Converter](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#base64-converter);
+* [MD5 Hash Module](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#md5-hashing);
+* [SHA1/SHA256/SHA512 Hash Modules](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#sha-hash-modules);
+* [RSA Encryption](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#rsa-encryption);
+* [xxHash Module](https://github.com/TinyPlay/PixelSecurityToolkit/wiki/Encryption-Providers#xxhash-module);
 
 ### Usage
 Any provider include encryption class based on *IDataEncryption* interface and may be initialized as separated object:
