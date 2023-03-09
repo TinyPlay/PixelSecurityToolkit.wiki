@@ -15,3 +15,10 @@ PixelSecurity Toolkit has different Secured Types. You can create your own Secur
 - SecuredDecimal / SecuredFloat / SecuredInt / SecuredLong etc.;
 - SequredQuaternion / SecuredVector2 / SecuredVector3 / SecuredVector4;
 - SecuredUInt / SecuredUShort etc.
+
+## Usage Example
+```csharp
+public MyClass{
+    public SecuredString mySecuredString = "Example"; // Will be automatically converted to secured format. Use Secured Memory Module to detect cheating.
+}
+```
